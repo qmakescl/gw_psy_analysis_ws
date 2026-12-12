@@ -1,0 +1,7 @@
+# 앱을 이 컴퓨터에서만 열고, 사용 통계를 밖으로 보내지 않는다
+[server]
+address = "localhost"
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false

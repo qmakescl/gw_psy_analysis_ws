@@ -1,0 +1,7 @@
+"dataset","scale","n_listwise","alpha_listwise","alpha_pairwise","alpha_without_reverse"
+"service_sample","Extraversion",20,0.9268,0.9268,-4.0665
+"bfi","Agreeableness",2709,0.7038,0.703,0.4306
+"bfi","Conscientiousness",2707,0.7293,0.7267,-0.289
+"bfi","Extraversion",2713,0.7609,0.7617,-0.6241
+"bfi","Neuroticism",2694,0.8133,0.814,0.8133
+"bfi","Openness",2726,0.6025,0.6002,-0.1569
