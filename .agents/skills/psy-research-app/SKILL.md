@@ -1,6 +1,6 @@
 ---
 name: psy-research-app
-description: 심리측정 연구자를 위한 분석 웹앱(응답 자료 불러오기, 전처리, 기술통계, 신뢰도·문항 분석, 결과 내보내기)의 PRD와 구현계획서를 인터뷰로 만든다. 연구 질문에서 필요한 기능을 끌어내고, 데이터 규약·분석 명세·기준값 대조 방법을 정해 docs/PRD.md와 docs/implementation-plan.md로 저장한다. 두 문서 사이에서 반드시 멈춰 사용자의 승인을 받는다. 사용자가 "연구자용 앱", "분석 앱 기획", "연구자 기능 PRD", "문항 분석 앱", "PRD로 구현계획서 만들어 줘"라고 하면 이 스킬을 쓴다. 응답을 받는 검사·설문 서비스의 PRD는 psy-service-prd를 쓴다. 코드를 구현하는 스킬이 아니다. Use for writing a PRD and an implementation plan for a psychometric data analysis app for researchers.
+description: 심리측정 연구자를 위한 분석 웹앱(응답 자료 불러오기, 전처리, 기술통계, 신뢰도·문항 분석, 결과 내보내기)의 PRD와 구현계획서를 인터뷰로 만든다. 연구 질문에서 필요한 기능을 끌어내고, 데이터 규약·분석 명세·기준값 대조 방법을 정해 docs/PRD.md와 docs/implementation-plan.md로 저장한다. 두 문서 사이에서 반드시 멈춰 사용자의 승인을 받는다. 사용자가 "연구자용 앱", "분석 앱 기획", "연구자 기능 PRD", "문항 분석 앱", "PRD로 구현계획서 만들어 줘"라고 하면 이 스킬을 쓴다. 응답을 받는 검사·설문 서비스의 PRD는 이 스킬의 대상이 아니다(사전과정의 psy-service-prd 스킬을 쓴다). 코드를 구현하는 스킬이 아니다. Use for writing a PRD and an implementation plan for a psychometric data analysis app for researchers.
 ---
 
 # 연구자용 심리측정 분석 앱: PRD와 구현계획서 만들기

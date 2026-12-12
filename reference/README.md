@@ -9,3 +9,5 @@ R의 `psych` 패키지로 미리 계산한 값이다. 앱의 결과가 맞는지
 | `item_total.csv` | 문항-나머지 상관(`r_item_rest`)과 문항 제거 시 α. 역채점 후, listwise |
 
 척도 점수는 `service_sample.csv`의 `score_mean` 열과 대조한다.
+
+응답 분포와 `bfi.csv`의 척도 점수는 기준값이 없다. 워크숍의 T5에서 R로 직접 구해 `user_item_freq.csv`, `user_scale_score.csv`라는 **새 파일**로 넣는다.
