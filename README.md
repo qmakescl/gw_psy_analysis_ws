@@ -43,7 +43,7 @@ uv pip install -r requirements.txt
 ## 주의
 
 - **실제 연구 자료를 이 폴더에 넣지 않는다.** 에이전트가 읽어 외부 서버로 보낼 수 있다.
-- `data/codebook_bfi.csv`의 `reverse` 칸은 일부러 비워 두었다. 워크숍에서 직접 채운다.
+- `data/codebook_bfi.csv`의 `reverse` 칸은 처음에는 비어 있다. 워크숍의 활동 2-1에서 연구자가 직접 채운다.
 - `reference/`의 기존 파일은 고치지 않는다. 새 기준값은 새 파일로 더한다.
 
 ## 자료 출처
