@@ -15,9 +15,10 @@
 - tests/ — 기준값 대조
 
 ### 준비와 실행
-- 설치: <가상환경 만들기와 requirements.txt 설치 명령>
-- 테스트: `python -m pytest` (`pytest`만 쓰면 engine 폴더를 찾지 못할 수 있다)
-- 앱 열기: `python -m streamlit run app.py`
+- 설치: `uv venv --python 3.12`, `uv pip install -r requirements.txt` (이미 `.venv`가 있으면 건너뛴다)
+- 테스트: `.venv/bin/python -m pytest` (`pytest`만 쓰면 engine 폴더를 찾지 못할 수 있다)
+- 앱 열기: `.venv/bin/python -m streamlit run app.py`
+- Windows에서는 `.venv/bin/python`을 `.venv\Scripts\python`으로 바꾼다
 
 ## 3. 작업 목록
 ### T1. <사용자가 보게 되는 결과로 이름 짓기>
@@ -36,6 +37,7 @@
 - PRD 8절의 기능을 만들지 않는다
 - 테스트를 통과시키려고 기준값 파일이나 허용 오차를 고치지 않는다
 - 기준값으로 확인하지 않은 계산식을 화면에 내지 않는다
+- 문항표의 `reverse`를 에이전트가 채우거나 바꾸지 않는다
 
 ## 6. 정해야 할 것
 ```
@@ -62,3 +64,5 @@
 T2 이후는 하지 마. 테스트를 먼저 쓰고, 그 다음 코드를 써.
 완료 기준: <T1의 확인 방법>
 ```
+
+다음 작업도 같은 형식으로 지시한다고 알려 준다. 작업 번호와 완료 기준을 바꾸고, "앞 작업의 테스트도 그대로 통과해야 해"를 더한다.
